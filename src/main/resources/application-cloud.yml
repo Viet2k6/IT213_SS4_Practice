@@ -1,0 +1,10 @@
+spring:
+  ai:
+    openai:
+      api-key: ${OPENROUTER_API_KEY:your-openrouter-key-here}
+      base-url: https://openrouter.ai/api/v1
+      chat:
+        options:
+          model: google/gemini-pro
+          temperature: 0.1
+          top-p: 0.5
