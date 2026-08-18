@@ -47,7 +47,6 @@ public class GlobalHandleException {
 
     @ExceptionHandler(Exception.class)
     public ResponseEntity<String> handleGenericException(Exception e) {
-        // Handle JSON parse errors from AI or other exceptions
         return ResponseEntity.badRequest().body("Có lỗi xảy ra trong quá trình trích xuất thông tin. Vui lòng thử lại với câu từ rõ ràng hơn. Chi tiết lỗi: " + e.getMessage());
     }
 }

@@ -61,7 +61,7 @@ public class BookingService {
             bookingRepository.save(booking);
             return "Đặt phòng thành công";
         } catch (Exception e) {
-            return e.getMessage(); // Catching exception here might suppress validation exception from GlobalHandleException.
+            return e.getMessage();
         }
     }
 }
